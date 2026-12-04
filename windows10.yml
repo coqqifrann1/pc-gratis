@@ -6,11 +6,12 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "10"
-      USERNAME: ${WINDOWS_USERNAME}
-      PASSWORD: ${WINDOWS_PASSWORD}
-      RAM_SIZE: "8G"
-      CPU_CORES: "4"
+  VERSION: "10"              # Windows version (10 or 11)
+  RAM_SIZE: "10G"           # RAM allocation
+  CPU_CORES: "4"            # CPU core count
+  DISK_SIZE: "64G"          # Virtual disk size
+  USERNAME: ${WINDOWS_USERNAME}
+  PASSWORD: ${WINDOWS_PASSWORD}
     cap_add:
       - NET_ADMIN
     ports:
